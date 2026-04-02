@@ -1,0 +1,11 @@
+fastapi
+faiss-cpu
+google-genai
+numpy
+pypdf
+python-dotenv
+python-multipart
+rank-bm25
+sentence-transformers
+streamlit
+uvicorn[standard]
