@@ -46,18 +46,9 @@ flowchart TD
 
 ## Screenshots
 
-### Home UI
+### UI Preview
 
-![Home UI](assets/screenshots/home.png)
-
-### Add Your Best Shots
-
-Drop your extra screenshots into `assets/screenshots/` and extend this section before the next push, for example:
-
-```md
-![Processed PDF](assets/screenshots/processed.png)
-![Chat Result](assets/screenshots/chat.png)
-```
+![RAG UI](assets/screenshots/Screenshot%20(171).png)
 
 ## Project Structure
 
